@@ -2,6 +2,10 @@
 
 Blush Fox is a custom Oh My Zsh prompt with a rose-pink frame, blush text, and emoji accents. It shows your current directory and displays the branch and working tree status inside Git repositories.
 
+## Preview
+
+![Blush Fox prompt preview with rose-pink lines, a flower, a Git branch, and a sparkle](preview.png)
+
 ## Install
 
 With Oh My Zsh already installed, download `blush-fox.zsh-theme` and run these commands from the folder where you saved it:
